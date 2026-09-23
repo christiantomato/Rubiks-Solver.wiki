@@ -11,4 +11,19 @@ There exists a unique element e such that for all a, a * e = e * a = a
 ### 4) Inverse Element: 
 For all a there exists a unique element a' such that a * a' = a' * a = e
 
+## The 2x2 as a Group
+To represent a 2x2 Rubiks Cube as a group, we define the set G to consist of all possible scrambles and the binary operation * which composes 2 scrambles to yield a new one. 
+
+### Cardinality of G (Number of Possible Scrambles)
+- 8 corners to permute, hence 8!
+- Each corner has 3 orientations, except we fix the last so the cube is solvable (no twisted corners) hence 3^7
+- Consider only one solved orientation and ignore redundancies (6 faces, 4 edges) hence / 24
+
+Combinations = 8! * 3^7 / 24 = 3,674,160
+
+### Generating Set of a Group
+A generating set of a group S is a subset of G such that any element of G can be expressed as a combination (under the group operation) of finitely many elements of the subset and their inverses. We then say G = \<S\>.
+
+A generator of our set G is S = {R, L, U, D, F, B}
+
 
