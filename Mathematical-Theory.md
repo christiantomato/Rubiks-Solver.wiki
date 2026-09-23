@@ -26,4 +26,6 @@ A generating set of a group S is a subset of G such that any element of G can be
 
 A generator of our set G is S = {R, L, U, D, F, B}
 
+The proof that S is a generator for G is left as an exercise to the reader. 
+
 
