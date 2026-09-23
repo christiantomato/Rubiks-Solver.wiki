@@ -1,1 +1,1 @@
-[Dev Log](https://github.com/christiantomato/Rubiks-Solver/wiki/Home/DevLog)
+[Dev Log](https://github.com/christiantomato/Rubiks-Solver/wiki/Dev-Log)
