@@ -3,7 +3,7 @@
 ## Group Definition: 
 A group (G, *) is a set G paired with a binary operation * satisfying the following axioms: 
 ### 1) Closure: 
-* : G x G -> G
+*: G x G -> G
 ### 2) Associativity: 
 (a * b) * c = a (b * c)
 ### 3) Identity Element: 
