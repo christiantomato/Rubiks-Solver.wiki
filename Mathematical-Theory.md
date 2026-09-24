@@ -25,3 +25,5 @@ Combinations = 8! * 3^7 / 24 = 3,674,160
 A generating set of a group S is a subset of G such that any element of G can be expressed as a combination (under the group operation) of finitely many elements of the subset and their inverses. We then say G = \<S\>.
 
 A generator of our set G is S = {R, L, U, D, F, B}
+
+In the implementation we use the fact that {D, B, L} is a generator so we can fix the UFR corner to remove redundant states which differ only by rotations. 
