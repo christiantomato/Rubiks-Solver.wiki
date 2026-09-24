@@ -19,3 +19,9 @@
 - Investigate how each generator move cycles corners and changes orientations, and rotations when reference UFR is moved. 
 
 ## Sep 23, 2026
+
+### Completed
+- Sketched out the permutation cycles and orientation changes for each generator.
+
+### TODO 
+- Implemenent the front end cube representation. 
