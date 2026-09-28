@@ -25,3 +25,11 @@
 
 ### TODO 
 - Implemenent the front end cube representation. 
+
+## Sep 28, 2026
+
+### Completed
+
+
+### TODO 
+
