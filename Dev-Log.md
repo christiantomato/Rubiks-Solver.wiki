@@ -29,7 +29,9 @@
 ## Sep 28, 2026
 
 ### Completed
-
+- Created a visual of the cube with each corner piece and sticker.
 
 ### TODO 
+- Separate responsibilities into files more cleanly for next time. 
+- Make I/O possible with move interactions and animations.
 
