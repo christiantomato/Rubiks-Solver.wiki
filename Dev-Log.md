@@ -38,7 +38,10 @@
 ## Oct 14, 2026
 
 ### Completed 
-- implemented the visual of the cube properly this time in an OOP fashion. 
+- Implemented the visual of the cube properly this time in an OOP fashion. 
+- All turns working.
 
 ### TODO
-- Get turns working. 
+- Animations.
+- Keyboard Inputs.
+- Update cube state in the backend with each turn. 
