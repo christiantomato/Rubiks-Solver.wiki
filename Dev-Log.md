@@ -35,3 +35,8 @@
 - Separate responsibilities into files more cleanly for next time. 
 - Make I/O possible with move interactions and animations.
 
+## Oct 14, 2026
+
+### Completed 
+
+### TODO
