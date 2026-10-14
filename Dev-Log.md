@@ -40,8 +40,8 @@
 ### Completed 
 - Implemented the visual of the cube properly this time in an OOP fashion. 
 - All turns working.
-
-### TODO
 - Animations.
 - Keyboard Inputs.
+
+### TODO
 - Update cube state in the backend with each turn. 
