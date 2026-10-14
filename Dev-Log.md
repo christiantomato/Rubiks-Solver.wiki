@@ -38,5 +38,7 @@
 ## Oct 14, 2026
 
 ### Completed 
+- implemented the visual of the cube properly this time in an OOP fashion. 
 
 ### TODO
+- Get turns working. 
