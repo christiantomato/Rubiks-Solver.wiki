@@ -26,4 +26,17 @@ A generating set of a group S is a subset of G such that any element of G can be
 
 A generator of our set G is S = {R, L, U, D, F, B}
 
-In the implementation we use the fact that {D, B, L} is a generator so we can fix the UFR corner to remove redundant states which differ only by rotations. 
+In the implementation we use the fact that {D, B, L} is a generator so we can fix the UFR corner to remove redundant states which differ only by rotations.
+
+### Representation of the Cube in Data
+We can represent the state of any scramble of the cube using 2 lists: A list keeping track of the permutations of each corner, and a list keeping track of the orientation of each corner. But recall as we fix the UFR corner, then we can omit this corner from the list, leaving us with 2 lists of length = 7. 
+
+Define the permutation list such that the index corresponds to a corner location, so that when permutation[i] = i the corner is permuted.
+
+Define the orientation list such that the index corresponds to a corner, and the value belongs to {0, 1, 2} where 0 is defined as oriented, 1 is defined as clockwise from oriented, 2 is defined as counter-clockwise from oriented. 
+
+Hence the solved state is: 
+
+[0, 1, 2, 3, 4, 5, 6]
+
+[0, 0, 0, 0, 0, 0, 0]
