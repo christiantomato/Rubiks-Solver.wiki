@@ -45,3 +45,12 @@
 
 ### TODO
 - Update cube state in the backend with each turn. 
+
+## Oct 15, 2026
+
+### Completed 
+- Added a scramble function (called by shift + s), solve will be called by (s).
+- Fixed disparity between backend and frontend representations by encoding cube rotations to the backend to ensure canonical representations. 
+
+### TODO
+- Determine the machine learning model to use. 
