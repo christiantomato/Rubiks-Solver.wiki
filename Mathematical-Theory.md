@@ -50,20 +50,34 @@ It is then natural to think about the optimal (shortest) path from a node to the
 ### Distribution of Scrambles by Distance
 Using the Quarter Turn Metric:
 
-0: 1 (solved state) 
+0: 1 (solved state)
+ 
 1:  6
+
 2:  27
+
 3:  120
+
 4:  534
+
 5:  2,256
+
 6:  8,969
+
 7:  33,058
+
 8:  114,149
+
 9:  360,508
-10: 930,588 
+
+10: 930,588
+ 
 11: 1,350,852
+
 12: 782,536
+
 13: 90,280
+
 14: 276
 
 Taking a weighted average, we result with an average distance of 10.67 turns, with a standard deviation of 1.1675, so our model should aim to find a solution around 9-11 moves on average. 
