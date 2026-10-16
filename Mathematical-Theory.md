@@ -45,7 +45,7 @@ Hence the solved state is:
 You can construct a [graph](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)) containing each 3,674,160 possible scrambles of the cube by defining nodes as possible states, and edges as moves.
 
 ### Breadth First Search for Optimal Paths
-It is then natural to think about the optimal (shortest) path from a node to the solved state. As the state space is relatively small (compared to the 3x3's 43 quintillion states), we can perform a breadth first search to map out each scrambles distance from the solved state. 
+It is then natural to think about the optimal (shortest) path from a node to the solved state. As the state space is relatively small (compared to the 3x3's 43 quintillion states), we can perform a [breadth first search](https://en.wikipedia.org/wiki/Breadth-first_search) to map out each scrambles distance from the solved state. 
 
 ### Distribution of Scrambles by Distance
 Using the Quarter Turn Metric:
