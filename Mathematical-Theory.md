@@ -40,3 +40,6 @@ Hence the solved state is:
 [0, 1, 2, 3, 4, 5, 6]
 
 [0, 0, 0, 0, 0, 0, 0]
+
+### State Graph of the Cube 
+You can construct a [graph](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)) of each possible scramble of the cube by defining nodes as possible states, and edges as moves.
