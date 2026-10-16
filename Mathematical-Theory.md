@@ -66,5 +66,4 @@ Using the Quarter Turn Metric:
 13: 90,280
 14: 276
 
-Taking a weighted average, we result with an average distance of 10.67 turns, with a deviation of x, so our model should aim to find a solution around (range) of moves. 
-
+Taking a weighted average, we result with an average distance of 10.67 turns, with a standard deviation of 1.1675, so our model should aim to find a solution around 9-11 moves on average. 
