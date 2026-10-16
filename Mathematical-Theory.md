@@ -28,7 +28,7 @@ A generator of our set G is S = {R, L, U, D, F, B}
 
 In the implementation we use the fact that {D, B, L} is a generator so we can fix the UFR corner to remove redundant states which differ only by rotations.
 
-### Representation of the Cube in Data
+## Representation of the Cube in Data
 We can represent the state of any scramble of the cube using 2 lists: A list keeping track of the permutations of each corner, and a list keeping track of the orientation of each corner. But recall as we fix the UFR corner, then we can omit this corner from the list, leaving us with 2 lists of length = 7. 
 
 Define the permutation list such that the index corresponds to a corner location, so that when permutation[i] = i the corner is permuted.
@@ -41,5 +41,30 @@ Hence the solved state is:
 
 [0, 0, 0, 0, 0, 0, 0]
 
-### State Graph of the Cube 
-You can construct a [graph](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)) of each possible scramble of the cube by defining nodes as possible states, and edges as moves.
+## State Graph of the Cube 
+You can construct a [graph](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)) containing each 3,674,160 possible scrambles of the cube by defining nodes as possible states, and edges as moves.
+
+### Breadth First Search for Optimal Paths
+It is then natural to think about the optimal (shortest) path from a node to the solved state. As the state space is relatively small (compared to the 3x3's 43 quintillion states), we can perform a breadth first search to map out each scrambles distance from the solved state. 
+
+### Distribution of Scrambles by Distance
+Using the Quarter Turn Metric:
+
+0: 1 (solved state) 
+1:  6
+2:  27
+3:  120
+4:  534
+5:  2,256
+6:  8,969
+7:  33,058
+8:  114,149
+9:  360,508
+10: 930,588 
+11: 1,350,852
+12: 782,536
+13: 90,280
+14: 276
+
+Taking a weighted average, we result with an average distance of 10.67 turns, with a deviation of x, so our model should aim to find a solution around (range) of moves. 
+
