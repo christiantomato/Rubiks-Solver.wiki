@@ -1,7 +1,7 @@
 # Groups
 
 ## Group Definition: 
-A group (G, *) is a set G paired with a binary operation * satisfying the following axioms: 
+A [group](https://en.wikipedia.org/wiki/Group_(mathematics)) (G, *) is a set G paired with a binary operation * satisfying the following axioms: 
 ### 1) Closure: 
 *: G x G -> G
 ### 2) Associativity: 
@@ -22,7 +22,7 @@ To represent a 2x2 Rubiks Cube as a group, we define the set G to consist of all
 Combinations = 8! * 3^7 / 24 = 3,674,160
 
 ### Generating Set of a Group
-A generating set of a group S is a subset of G such that any element of G can be expressed as a combination (under the group operation) of finitely many elements of the subset and their inverses. We then say G = \<S\>.
+[a generating set of a group](https://en.wikipedia.org/wiki/Generating_set_of_a_group) S is a subset of G such that any element of G can be expressed as a combination (under the group operation) of finitely many elements of the subset and their inverses. We then say G = \<S\>.
 
 A generator of our set G is S = {R, L, U, D, F, B}
 
