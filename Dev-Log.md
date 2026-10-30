@@ -54,3 +54,4 @@
 
 ### TODO
 - Determine the machine learning model to use. 
+- Clean and remove corner index attribute I think its not needed.
