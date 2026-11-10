@@ -55,3 +55,11 @@
 ### TODO
 - Determine the machine learning model to use. 
 - Clean and remove corner index attribute I think its not needed.
+
+## Nov 8/9/10, 2026 
+
+### Completed
+- Cleaned and pdoc'd everything 
+
+### TODO 
+- Study
